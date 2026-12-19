@@ -1,0 +1,28 @@
+{
+  "title": "FNB x Phong Đình",
+  "subtitle": "Developer game and website prototype.",
+  "avatar": "⚡",
+  "footer": "Developer: Phong đình\nChịu trách nhiệm bởi FNB STUDIO",
+  "links": [
+    {"title": "Link 1", "url": "https://link4m.net/Rpf3K11G", "desc": "Chạm để mở đường dẫn.", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Link 2", "url": "https://link4m.org/ifBUWx7N", "desc": "Chạm để mở đường dẫn.", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Claude", "url": "https://claude.ai", "desc": "Trợ lý AI của Anthropic.", "icon": "🤖", "category": "Tiện ích"},
+    {"title": "Discord", "url": "https://discord.gg/RsC7sW8mF", "desc": "Tham gia cộng đồng trên Discord.", "icon": "💬", "category": "Cộng đồng"},
+    {"title": "Link 5", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Link 6", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Link 7", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Link 8", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Link 9", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Link 10", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Link 11", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Link 12", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Link 13", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Link 14", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Link 15", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Link 16", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Link 17", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Link 18", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Link 19", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Link 20", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"}
+  ]
+}
