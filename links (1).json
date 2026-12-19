@@ -4,9 +4,9 @@
   "avatar": "⚡",
   "footer": "Developer: Phong đình\nChịu trách nhiệm bởi FNB STUDIO",
   "links": [
-    {"title": "Link 1", "url": "https://link4m.net/Rpf3K11G", "desc": "Chạm để mở đường dẫn.", "icon": "🔗", "category": "Liên kết"},
-    {"title": "Link 2", "url": "https://link4m.org/ifBUWx7N", "desc": "Chạm để mở đường dẫn.", "icon": "🔗", "category": "Liên kết"},
-    {"title": "Claude", "url": "https://claude.ai", "desc": "Trợ lý AI của Anthropic.", "icon": "🤖", "category": "Tiện ích"},
+    {"title": "Supersonic Thunder", "url": "https://link4m.net/Rpf3K11G", "desc": "Chạm để mở đường dẫn.", "icon": "🔗", "category": "Liên kết"},
+    {"title": "idroid IDS v0.10", "url": "https://link4m.org/ifBUWx7N", "desc": "Chạm để mở đường dẫn.", "icon": "🔗", "category": "Liên kết"},
+    {"title": "Trợ lí AI", "url": "https://claude.ai", "desc": "Trợ lý AI của Anthropic.", "icon": "🤖", "category": "Tiện ích"},
     {"title": "Discord", "url": "https://discord.gg/RsC7sW8mF", "desc": "Tham gia cộng đồng trên Discord.", "icon": "💬", "category": "Cộng đồng"},
     {"title": "Link 5", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"},
     {"title": "Link 6", "url": "", "desc": "", "icon": "🔗", "category": "Liên kết"},
